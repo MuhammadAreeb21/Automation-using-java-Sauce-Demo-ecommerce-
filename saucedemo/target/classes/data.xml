@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestData>
+    <validusercredential>
+        <username>standard_user</username>
+        <password>secret_sauce</password>
+    </validusercredential>
+    
+    <invalidusercredential>
+        <username>standard_user</username>
+        <password>secret_sauces</password>
+    </invalidusercredential>
+    <sortvalue>
+        <username>standard_user</username>
+        <password>secret_sauce</password>
+        <sortoption>Price (low to high)</sortoption>
+    </sortvalue>
+</TestData>
